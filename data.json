@@ -1,0 +1,13 @@
+{"intents":[
+	{"tag": "contact",
+	 "patterns":["إتصل بنا","رقم الهاتف","التواصل","إتصال بنا"],
+	 "responses":["Wsup wsuuuup", "good to see you again!","Hi there,how can I help? "],
+	 "context_set":""
+	},
+    {"tag": "forsa",
+        "patterns":["more informations","infos","Hello","Good day","whats up","Yo"],
+        "responses":["Forsa is ......... "],
+        "context_set":""
+       }
+    ]
+}     
